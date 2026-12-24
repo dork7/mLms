@@ -18,9 +18,9 @@
     "fee-reminders": "tsx --env-file-if-exists=.env scripts/send-fee-reminders.ts"
   },
   "dependencies": {
-    "better-auth": "1.7.14",
+    "better-auth": "1.7.32",
     "drizzle-orm": "0.45.4",
-    "next": "16.4.3",
+    "next": "16.5.3",
     "nodemailer": "10.3.1",
     "pg": "8.23.1",
     "playwright": "1.64.1",
@@ -41,5 +41,10 @@
     "tsx": "4.23.15",
     "typescript": "6.0.3",
     "vitest": "5.0.5"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
   }
 }
